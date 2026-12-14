@@ -4,7 +4,7 @@ import { CommonModule } from '@angular/common';
 interface Project {
   id: string; title: string; desc: string;
   tags: string[]; status: string; statusColor: string;
-  feat: boolean; repo?: string;
+  feat: boolean; repo?: string; code?: string;
 }
 
 @Component({
@@ -48,6 +48,7 @@ interface Project {
           </div>
           <div class="pclinks">
             <a class="plbtn out" *ngIf="p.repo" [href]="p.repo" target="_blank">▶ VER DEMO</a>
+            <a class="plbtn out" *ngIf="p.code" [href]="p.code" target="_blank">⌥ VER CÓDIGO</a>
           </div>
         </article>
       </div>
@@ -120,10 +121,11 @@ export class ProjectsComponent {
   projects: Project[] = [
     {
       id: '05', title: 'VOID STREETWEAR (NEXLINE)',
-      desc: 'E-commerce de streetwear, proyecto final de DAW. Catálogo con carrito y wishlist, autenticación con JWT, pagos con Stripe y panel de administración. Frontend desplegado en Vercel y API REST propia en Render con MongoDB Atlas.',
+      desc: 'E-commerce de streetwear (TFG). Tienda online con catálogo, autenticación JWT, pagos con Stripe y emails. Frontend en Vercel y API REST propia en Render con MongoDB Atlas.',
       tags: ['TypeScript','Node.js','Express','MongoDB','Stripe','JWT'],
       status: 'SHIPPED', statusColor: '#00ff41', feat: true,
-      repo: 'https://lukylu-nexlinevercel.vercel.app'
+      repo: 'https://lukylu-nexlinevercel.vercel.app',
+      code: 'https://github.com/lukylu/nexline.vercel'
     },
     {
       id: '01', title: 'SITIO WEB FUNIVERS',
@@ -134,19 +136,20 @@ export class ProjectsComponent {
     {
       id: '02', title: 'PORTFOLIO PERSONAL',
       desc: 'Portfolio de presentación profesional desarrollado con Angular 21. Estética retro/glitch años 90 con animaciones CSS y componentes standalone.',
-      tags: ['Angular','TypeScript','CSS'],
+      tags: ['Angular 21','TypeScript','CSS'],
       status: 'SHIPPED', statusColor: '#00ff41', feat: false
     },
     {
-      id: '03', title: 'PROYECTO DAW',
-      desc: 'Aplicación web completa desarrollada durante el ciclo formativo de DAW. CRUD con PHP y MySQL, lógica de negocio en Java.',
-      tags: ['PHP','MySQL','Java','HTML','CSS'],
-      status: 'SHIPPED', statusColor: '#00ff41', feat: false
+      id: '03', title: 'API REST',
+      desc: 'API REST tipada con autenticación JWT y base de datos MySQL. Código en GitHub (lukylu/API_REST).',
+      tags: ['Node.js','Express','TypeScript','MySQL','JWT'],
+      status: 'SHIPPED', statusColor: '#00ff41', feat: false,
+      code: 'https://github.com/lukylu/API_REST'
     },
     {
       id: '04', title: 'IRONCORE GYM',
-      desc: 'Aplicación web fullstack que simula la experiencia completa de un gimnasio real. Registro e inicio de sesión con autenticación persistida en base de datos, obligatoria para reservar clases y pistas de pádel, cancelar reservas, comprar membresías y hacerse socio. Panel personal con historial de gasto, reservas activas e información del equipamiento. Modo administrador protegido por clave secreta con acceso a la base de datos completa — usuarios registrados con contraseñas hasheadas — y exportación en JSON. Desplegada en Vercel.',
-      tags: ['Angular','TypeScript','CSS','MySQL','Auth','Admin Panel','Vercel'],
+      desc: 'Reservas de clases y pádel, login, membresías y panel admin. Desplegada en Vercel.',
+      tags: ['Angular 21','TypeScript','CSS'],
       status: 'SHIPPED', statusColor: '#00ff41', feat: true,
       repo: 'https://gimnasio-app-psi.vercel.app/'
     }

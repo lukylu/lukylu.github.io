@@ -22,8 +22,8 @@ import { Component, ViewEncapsulation } from '@angular/core';
               <span class="cper">2024 – 2026</span>
             </div>
           </div>
-          <h3 class="cdeg">DESARROLLO DE APLICACIONES WEB (FP2)</h3>
-          <p class="csch"><span>@</span> FuniverS / TuniverS Formación</p>
+          <h3 class="cdeg">DESARROLLO DE APLICACIONES WEB (FP SUPERIOR)</h3>
+          <p class="csch"><span>@</span> Tunivers Formación</p>
           <div class="ctags">
             <span class="tag">HTML</span><span class="tag">CSS</span>
             <span class="tag">JavaScript</span><span class="tag">PHP</span>
@@ -55,7 +55,7 @@ import { Component, ViewEncapsulation } from '@angular/core';
           <div class="ctags">
             <span class="tag">Ciencias</span><span class="tag">Tecnología</span>
           </div>
-          <div class="cgrade"><span class="gl">EBAU:</span><span class="gv">Realizada y aprobada</span></div>
+          <div class="cgrade"><span class="gl">ENFOQUE:</span><span class="gv">Ciencias y Tecnología</span></div>
         </div>
 
 

@@ -33,7 +33,7 @@ import { ScrollService } from '../../services/scroll.service';
         <p class="hero-desc">
           Técnico Superior en <span class="hl">Desarrollo de Aplicaciones Web</span> (DAW, 2026).
           Desarrollador fullstack junior, enfocado en frontend con <span class="hl">Angular y TypeScript</span>,
-          con experiencia real en prácticas. Basado en <span class="hl">Avilés, Asturias</span>.
+          con experiencia real en prácticas. Busco mi primera oportunidad junior en <span class="hl">Asturias o en remoto</span>, con disponibilidad inmediata.
         </p>
         <div class="hero-acts">
           <button class="btn-p" (click)="scroll('projects')">▶ VER PROYECTOS</button>
@@ -41,7 +41,7 @@ import { ScrollService } from '../../services/scroll.service';
           <a class="btn-o" href="Lucas_Fernandez_Iglesias_CV_Desarrollo.pdf" download>⬇ DESCARGAR CV</a>
         </div>
         <div class="badges">
-          <span class="badge">Angular</span><span class="badge">TypeScript</span>
+          <span class="badge">Angular 21</span><span class="badge">TypeScript</span>
           <span class="badge">Tailwind CSS</span><span class="badge">Node.js</span>
           <span class="badge">Express</span><span class="badge">MongoDB</span><span class="badge">Docker</span>
         </div>
@@ -93,7 +93,7 @@ import { ScrollService } from '../../services/scroll.service';
 })
 export class HeroComponent implements OnInit, OnDestroy {
   typed = '';
-  private roles = ['DESARROLLADOR WEB','FULLSTACK JUNIOR','FRONTEND DEVELOPER','DISPONIBLE AHORA'];
+  private roles = ['DESARROLLADOR DE APLICACIONES WEB','ANGULAR 21','FULLSTACK JUNIOR','DISPONIBLE AHORA'];
   private ri = 0; private ti = 0; private deleting = false;
   private timeoutId: any;
   constructor(private scrollService: ScrollService, private cdr: ChangeDetectorRef) {}

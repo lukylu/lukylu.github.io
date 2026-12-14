@@ -45,11 +45,6 @@ import { Component, ViewEncapsulation } from '@angular/core';
               <span class="lklbl">GITHUB</span>
               <span class="lkarr">→</span>
             </a>
-            <a class="lkcard" href="https://www.linkedin.com/in/lucas-fdez-iglesias-bb42b0258/" target="_blank">
-              <span class="lkicon">🔗</span>
-              <span class="lklbl">LINKEDIN</span>
-              <span class="lkarr">→</span>
-            </a>
             <a class="lkcard" href="mailto:lucasfdeziglesias24@gmail.com">
               <span class="lkicon">✉</span>
               <span class="lklbl">lucasfdeziglesias24@gmail.com</span>
@@ -70,7 +65,7 @@ import { Component, ViewEncapsulation } from '@angular/core';
             <span class="avdot blink">●</span>
             <div>
               <p class="avtitle">DISPONIBLE AHORA</p>
-              <p class="avsub">Buscando primer empleo · Avilés, Asturias</p>
+              <p class="avsub">Buscando primer empleo · Avilés, Asturias o remoto · Disponibilidad inmediata</p>
             </div>
           </div>
         </div>

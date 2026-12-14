@@ -28,7 +28,7 @@ import { CommonModule } from '@angular/common';
           <div class="lblocks">
             <div class="lb" *ngFor="let b of spanishBlocks" [style.background]="b ? '#00ff41' : 'transparent'" [style.box-shadow]="b ? '0 0 4px #00ff41' : 'none'"></div>
           </div>
-          <span class="lpct">100%</span>
+          <span class="lpct">Nativo</span>
         </div>
 
         <div class="lcard pbox">
@@ -43,7 +43,7 @@ import { CommonModule } from '@angular/common';
           <div class="lblocks">
             <div class="lb" *ngFor="let b of englishBlocks" [style.background]="b ? '#00ffff' : 'transparent'" [style.box-shadow]="b ? '0 0 4px #00ffff' : 'none'"></div>
           </div>
-          <span class="lpct">72%</span>
+          <span class="lpct">B2 · Oxford 2025</span>
         </div>
 
       </div>
