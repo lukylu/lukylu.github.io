@@ -8,7 +8,7 @@ import { Component, ViewEncapsulation } from '@angular/core';
     <footer>
       <div class="fline"></div>
       <div class="fcontent">
-        <span class="fcopy"><span class="p">C:\&gt;</span>© 2025 LUCAS FDEZ IGLESIAS — JUNIOR DEV</span>
+        <span class="fcopy"><span class="p">C:\&gt;</span>© 2026 LUCAS FDEZ IGLESIAS — JUNIOR DEV</span>
         <span class="fmade">HECHO CON <span class="h">♥</span> Y MUCHO <span class="a">ANGULAR</span></span>
         <span class="fstatus"><span class="blink">●</span> ONLINE</span>
       </div>

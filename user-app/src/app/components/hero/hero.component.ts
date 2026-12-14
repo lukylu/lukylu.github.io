@@ -31,18 +31,19 @@ import { ScrollService } from '../../services/scroll.service';
           <span class="blink" style="color:var(--yellow)">█</span>
         </div>
         <p class="hero-desc">
-          Joven <span class="hl">Desarrollador de Aplicaciones Web</span> con ganas de poner en práctica
-          mis conocimientos en el ámbito laboral. Estudiando <span class="hl">DAW en FuniverS</span>
-          y con experiencia real en prácticas. Basado en <span class="hl">Avilés, Asturias</span>.
+          Técnico Superior en <span class="hl">Desarrollo de Aplicaciones Web</span> (DAW, 2026).
+          Desarrollador fullstack junior, enfocado en frontend con <span class="hl">Angular y TypeScript</span>,
+          con experiencia real en prácticas. Basado en <span class="hl">Avilés, Asturias</span>.
         </p>
         <div class="hero-acts">
           <button class="btn-p" (click)="scroll('projects')">▶ VER PROYECTOS</button>
           <button class="btn-o" (click)="scroll('contact')">✉ CONTACTAR</button>
+          <a class="btn-o" href="Lucas_Fernandez_Iglesias_CV_Desarrollo.pdf" download>⬇ DESCARGAR CV</a>
         </div>
         <div class="badges">
-          <span class="badge">HTML</span><span class="badge">CSS</span>
-          <span class="badge">JavaScript</span><span class="badge">PHP</span>
-          <span class="badge">MySQL</span><span class="badge">Java</span><span class="badge">Docker</span>
+          <span class="badge">Angular</span><span class="badge">TypeScript</span>
+          <span class="badge">Tailwind CSS</span><span class="badge">Node.js</span>
+          <span class="badge">Express</span><span class="badge">MongoDB</span><span class="badge">Docker</span>
         </div>
       </div>
       <div class="ascii"> ██████╗ ███████╗██╗   ██╗
@@ -76,6 +77,7 @@ import { ScrollService } from '../../services/scroll.service';
     .hero-desc { font-family:var(--fm); font-size:.88rem; color:var(--muted); line-height:1.8; max-width:500px; }
     .hero-desc .hl { color:var(--cyan); text-shadow:0 0 6px rgba(0,255,255,.4); }
     .hero-acts { display:flex; gap:16px; flex-wrap:wrap; }
+    .hero-acts a { text-decoration:none; text-align:center; }
     .btn-p { font-family:var(--fp); font-size:.5rem; background:var(--cyan); color:var(--bg); border:2px solid var(--cyan); padding:12px 20px; cursor:pointer; box-shadow:4px 4px 0 rgba(0,140,140,.5); transition:all .2s; letter-spacing:.04em; }
     .btn-p:hover { background:transparent; color:var(--cyan); transform:translate(-2px,-2px); box-shadow:6px 6px 0 rgba(0,140,140,.5); }
     .btn-o { font-family:var(--fp); font-size:.5rem; background:transparent; color:var(--magenta); border:2px solid var(--magenta); padding:12px 20px; cursor:pointer; box-shadow:4px 4px 0 rgba(140,0,140,.4); transition:all .2s; letter-spacing:.04em; }
@@ -85,13 +87,13 @@ import { ScrollService } from '../../services/scroll.service';
     .ascii { position:absolute; right:64px; top:50%; transform:translateY(-50%); opacity:.05; font-family:var(--fm); font-size:.68rem; color:var(--cyan); line-height:1.3; pointer-events:none; white-space:pre; }
     .scroll-hint { position:absolute; right:32px; bottom:48px; display:flex; flex-direction:column; align-items:center; gap:6px; font-family:var(--fm); font-size:.58rem; color:var(--muted); letter-spacing:.1em; }
     .scroll-arrow { animation:bounce 1.5s infinite; }
-    @media(max-width:768px){ #hero{padding:100px 24px 60px} .ascii{display:none} .scroll-hint{display:none} .sbar{padding:4px 24px} .hero-content{gap:20px} .hero-role{font-size:1.5rem} .hero-desc{font-size:.8rem} }
+    @media(max-width:768px){ #hero{padding:100px 24px 60px} .hero-glow{width:260px;height:260px;right:-130px;opacity:.6} .ascii{display:none} .scroll-hint{display:none} .sbar{padding:4px 24px} .hero-content{gap:20px} .hero-role{font-size:1.5rem} .hero-desc{font-size:.8rem} }
     @media(max-width:480px){ #hero{padding:90px 16px 50px} .hero-role{font-size:1.2rem} .hero-desc{font-size:.75rem} .btn-p,.btn-o{font-size:.42rem;padding:10px 14px} .hero-acts{flex-direction:column;gap:10px} .badges{gap:6px} .badge{font-size:.62rem;padding:2px 7px} }
   `]
 })
 export class HeroComponent implements OnInit, OnDestroy {
   typed = '';
-  private roles = ['DESARROLLADOR WEB','ESTUDIANTE DAW','FRONTEND DEVELOPER','DISPONIBLE AHORA'];
+  private roles = ['DESARROLLADOR WEB','FULLSTACK JUNIOR','FRONTEND DEVELOPER','DISPONIBLE AHORA'];
   private ri = 0; private ti = 0; private deleting = false;
   private timeoutId: any;
   constructor(private scrollService: ScrollService, private cdr: ChangeDetectorRef) {}

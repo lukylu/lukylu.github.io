@@ -50,9 +50,14 @@ import { Component, ViewEncapsulation } from '@angular/core';
               <span class="lklbl">LINKEDIN</span>
               <span class="lkarr">→</span>
             </a>
-            <a class="lkcard" href="mailto:lucasfdezdev@gmail.com">
+            <a class="lkcard" href="mailto:lucasfdeziglesias24@gmail.com">
               <span class="lkicon">✉</span>
               <span class="lklbl">lucasfdeziglesias24@gmail.com</span>
+              <span class="lkarr">→</span>
+            </a>
+            <a class="lkcard" href="Lucas_Fernandez_Iglesias_CV_Desarrollo.pdf" download>
+              <span class="lkicon">⬇</span>
+              <span class="lklbl">DESCARGAR CV</span>
               <span class="lkarr">→</span>
             </a>
             <a class="lkcard" href="tel:+34684604982">

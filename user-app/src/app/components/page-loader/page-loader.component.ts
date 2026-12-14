@@ -10,7 +10,7 @@ import { CommonModule } from '@angular/common';
     <div id="loader" [class.hide]="hidden">
       <div class="bios-box">
         <div id="blines">
-          <p class="bline">PORTFOLIO BIOS v1.0 — 2025</p>
+          <p class="bline">PORTFOLIO BIOS v1.0 — 2026</p>
           <p class="bline">CPU: JUNIOR DEV @ 100MHz</p>
           <p class="bline">RAM: 640KB IDEAS...<span style="color:var(--cyan)"> OK</span></p>
           <p class="bline" *ngFor="let l of bootLines">

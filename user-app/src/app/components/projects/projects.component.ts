@@ -119,7 +119,14 @@ export class ProjectsComponent {
 
   projects: Project[] = [
     {
-      id: '01', title: 'SITIO WEB FUNIVERSS',
+      id: '05', title: 'VOID STREETWEAR (NEXLINE)',
+      desc: 'E-commerce de streetwear, proyecto final de DAW. Catálogo con carrito y wishlist, autenticación con JWT, pagos con Stripe y panel de administración. Frontend desplegado en Vercel y API REST propia en Render con MongoDB Atlas.',
+      tags: ['TypeScript','Node.js','Express','MongoDB','Stripe','JWT'],
+      status: 'SHIPPED', statusColor: '#00ff41', feat: true,
+      repo: 'https://lukylu-nexlinevercel.vercel.app'
+    },
+    {
+      id: '01', title: 'SITIO WEB FUNIVERS',
       desc: 'Desarrollo frontend completo durante las prácticas FCT. Página principal con diseño responsivo usando Tailwind CSS, base de datos de productos integrada dinámicamente.',
       tags: ['HTML','CSS','Tailwind CSS','PHP','MySQL'],
       status: 'SHIPPED', statusColor: '#00ff41', feat: true
