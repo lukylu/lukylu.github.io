@@ -45,7 +45,7 @@ import { Component, ViewEncapsulation } from '@angular/core';
               <span class="lklbl">GITHUB</span>
               <span class="lkarr">→</span>
             </a>
-            <a class="lkcard" href="https://www.linkedin.com/in/lucas-fdez-iglesias-bb42b0258/" target="_blank">
+            <a class="lkcard" href="https://www.linkedin.com/in/lucas-fern%C3%A1ndez-iglesias/" target="_blank">
               <span class="lkicon">🔗</span>
               <span class="lklbl">LINKEDIN</span>
               <span class="lkarr">→</span>
