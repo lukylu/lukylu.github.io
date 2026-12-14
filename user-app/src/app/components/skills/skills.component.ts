@@ -1,7 +1,7 @@
 import { Component, ViewEncapsulation } from '@angular/core';
 import { CommonModule } from '@angular/common';
 
-interface Skill { n: string; ic: string; }
+interface Skill { n: string; ic: string; l: number; }
 
 @Component({
   selector: 'app-skills',
@@ -27,6 +27,11 @@ interface Skill { n: string; ic: string; }
           <div class="skicon">{{s.ic}}</div>
           <div class="skinfo">
             <span class="skname">{{s.n}}</span>
+            <div class="skstars">
+              <span *ngFor="let star of getStars(s.l); let i = index"
+                    [style.color]="i < s.l ? lvlColors[s.l] : 'rgba(232,232,232,.2)'">★</span>
+            </div>
+            <span class="sklvl" [style.color]="lvlColors[s.l]">{{lvlLabels[s.l]}}</span>
           </div>
         </div>
       </div>
@@ -81,25 +86,27 @@ interface Skill { n: string; ic: string; }
 })
 export class SkillsComponent {
   activeTab: 'FRONTEND' | 'BACKEND' | 'TOOLS' = 'FRONTEND';
+  lvlColors = ['', '#ff00ff', '#ffff00', '#00ffff', '#00ff41', '#ffd700'];
+  lvlLabels = ['', 'NOVATO', 'APRENDIZ', 'CAPAZ', 'HÁBIL', 'EXPERTO'];
 
   allSkills: Record<string, Skill[]> = {
     FRONTEND: [
-      { n: 'Angular 21', ic: '🅰' }, { n: 'TypeScript', ic: '𝓣' },
-      { n: 'Tailwind CSS', ic: '💨' }, { n: 'JavaScript', ic: '⚡' },
-      { n: 'HTML5', ic: '🌐' }, { n: 'CSS3', ic: '🎨' }
+      { n: 'HTML', ic: '🌐', l: 5 }, { n: 'CSS', ic: '🎨', l: 5 }, { n: 'SCSS', ic: '💎', l: 4 },
+      { n: 'Angular', ic: '🅰', l: 4 }, { n: 'Tailwind CSS', ic: '💨', l: 4 },
+      { n: 'JavaScript', ic: '⚡', l: 3 }, { n: 'TypeScript', ic: '𝓣', l: 3 }
     ],
     BACKEND: [
-      { n: 'Node.js', ic: '🟢' }, { n: 'Express', ic: '🚂' },
-      { n: 'APIs REST', ic: '🔌' }, { n: 'PHP', ic: '🐘' },
-      { n: 'Java', ic: '☕' }, { n: 'SQL', ic: '📊' },
-      { n: 'MySQL', ic: '🗄' }, { n: 'MongoDB', ic: '🍃' }
+      { n: 'SQL', ic: '📊', l: 4 }, { n: 'MySQL', ic: '🗄', l: 4 }, { n: 'SQLite', ic: '🗃️', l: 4 },
+      { n: 'MongoDB', ic: '🍃', l: 3 }, { n: 'Java', ic: '☕', l: 3 }, { n: 'Docker', ic: '🐋', l: 2 },
+      { n: 'PHP', ic: '🐘', l: 2 }
     ],
     TOOLS: [
-      { n: 'Docker', ic: '🐋' }, { n: 'Git', ic: '🌿' }, { n: 'Linux', ic: '🐧' },
-      { n: 'IA en desarrollo Full-Stack', ic: '🤖' }, { n: 'SEO para IA', ic: '🔎' }
+      { n: 'VS Code', ic: '💙', l: 5 }, { n: 'Vite', ic: '⚡', l: 4 }, { n: 'Git', ic: '🌿', l: 3 },
+      { n: 'Render', ic: '☁️', l: 3 }, { n: 'Linux', ic: '🐧', l: 2 }
     ]
   };
 
   get currentSkills(): Skill[] { return this.allSkills[this.activeTab]; }
   setTab(tab: 'FRONTEND' | 'BACKEND' | 'TOOLS'): void { this.activeTab = tab; }
+  getStars(l: number): number[] { return Array(5).fill(0); }
 }

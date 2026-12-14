@@ -22,16 +22,18 @@ import { Component, ViewEncapsulation } from '@angular/core';
               <span class="ep">16/02/2026 – 17/04/2026</span>
               <span class="ebadge"><span class="blink">▶</span> PRÁCTICAS FCT</span>
             </div>
-            <h3 class="er">DESARROLLADOR DE APLICACIONES WEB</h3>
+            <h3 class="er">DESARROLLADOR WEB FULL-STACK</h3>
             <p class="eco"><span>$</span> Kodas Solutions</p>
             <p class="edesc">
-              Desarrollo de dos plataformas integrales con Angular 21 y APIs REST.
-              Componentes reutilizables e interfaces orientadas al rendimiento.
-              Integración de IA para optimizar los flujos de desarrollo Full-Stack.
+              Desarrollo de 2 plataformas web con Angular 21 y creación de APIs REST para la gestión integral de datos.
+              Contribución directa a mejorar la visibilidad de los productos con soluciones de software robustas de inicio a fin.
+              Alta proactividad y adaptación rápida a un stack tecnológico completo (Frontend & Backend) en semanas.
+              Uso estratégico de Inteligencia Artificial para acelerar el desarrollo full-stack y optimizar flujos.
             </p>
             <div class="etags">
-              <span class="etag">Angular 21</span><span class="etag">TypeScript</span>
-              <span class="etag">APIs REST</span><span class="etag">IA en desarrollo Full-Stack</span>
+              <span class="etag">Angular 21</span><span class="etag">HTML</span>
+              <span class="etag">CSS</span><span class="etag">TypeScript</span>
+              <span class="etag">API REST (Backend)</span><span class="etag">IA & Prompting</span>
             </div>
           </div>
         </div>
@@ -46,13 +48,14 @@ import { Component, ViewEncapsulation } from '@angular/core';
             <h3 class="er">DESARROLLADOR DE APLICACIONES WEB</h3>
             <p class="eco"><span>$</span> FuniverS</p>
             <p class="edesc">
-              Interfaces web responsivas con Tailwind CSS.
-              Bases de datos y contenido dinámico mediante integración backend.
-              Validación funcional y optimización del rendimiento del sitio.
+              Desarrollo frontend completo del sitio web, incluyendo estructura y diseño de la página principal.
+              Implementación de estilos responsivos con Tailwind CSS. Creación y gestión de base de datos con información de productos.
+              Integración de la base de datos con el sitio para mostrar contenido dinámico.
+              Pruebas de funcionamiento y optimización del rendimiento general.
             </p>
             <div class="etags">
-              <span class="etag">Tailwind CSS</span><span class="etag">Integración backend</span>
-              <span class="etag">Bases de datos</span>
+              <span class="etag">HTML</span><span class="etag">CSS</span>
+              <span class="etag">Tailwind CSS</span><span class="etag">MySQL</span><span class="etag">PHP</span>
             </div>
           </div>
         </div>

@@ -18,14 +18,14 @@ import { Component, ViewEncapsulation } from '@angular/core';
         <div class="cert-card pbox">
           <div class="ch">
             <span class="ci">01</span>
-            <span class="cper">2026</span>
+            <span class="cper">13/03/2026</span>
           </div>
           <h3 class="cdeg">INICIACIÓN AL DESARROLLO CON IA</h3>
           <p class="csch"><span>@</span> BIG school</p>
           <div class="ctags">
             <span class="tag">IA</span>
             <span class="tag">Agentes</span>
-            <span class="tag">Desarrollo con IA</span>
+            <span class="tag">Ciberseguridad</span>
             <span class="tag">Prompting</span>
           </div>
           <div class="cgrade"><span class="gl">CERT:</span><span class="gv">Desarrollo con IA: de 0 a Producción</span></div>
@@ -34,7 +34,7 @@ import { Component, ViewEncapsulation } from '@angular/core';
         <div class="cert-card pbox">
           <div class="ch">
             <span class="ci">02</span>
-            <span class="cper">2026</span>
+            <span class="cper">31/05/2026</span>
           </div>
           <h3 class="cdeg">SEO PARA IA Y GOOGLE</h3>
           <p class="csch"><span>@</span> BIG school</p>
@@ -45,20 +45,6 @@ import { Component, ViewEncapsulation } from '@angular/core';
             <span class="tag">Tráfico</span>
           </div>
           <div class="cgrade"><span class="gl">CERT:</span><span class="gv">Optimización & Estrategia de Tráfico con IA</span></div>
-        </div>
-
-        <div class="cert-card pbox">
-          <div class="ch">
-            <span class="ci">03</span>
-            <span class="cper">2026</span>
-          </div>
-          <h3 class="cdeg">CIBERSEGURIDAD Y HACKING ÉTICO</h3>
-          <p class="csch"><span>@</span> BIG school</p>
-          <div class="ctags">
-            <span class="tag">Ciberseguridad</span>
-            <span class="tag">Hacking ético</span>
-          </div>
-          <div class="cgrade"><span class="gl">CERT:</span><span class="gv">Ciberseguridad y Hacking Ético</span></div>
         </div>
 
       </div>
